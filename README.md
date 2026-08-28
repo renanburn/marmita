@@ -47,6 +47,12 @@ Aqui você não recebe um truque de prompt. Recebe seis regras, um bloco pra col
 
 O detalhe de cada uma, com o porquê e o que fazer, está no [`GUIA.md`](GUIA.md). As travas que impedem a economia de virar burrice estão em [`principios/`](principios/).
 
+## Quanto poupa
+
+<p align="center"><img src="assets/comparativo.png" alt="Três pares de barras comparando tokens enviados sem e com marmita: sessão longa −58%, documento colado −98%, conselho sem número −91%" width="900"></p>
+
+Aritmética, não fatura: as premissas estão em [`comparativo/README.md`](comparativo/README.md), junto com um número medido de verdade (−35% por mensagem só trocando a forma de mandar o contexto).
+
 ## Instala em 3 passos
 
 1. **Cola o bloco no manual da sua IA.** O [`template/bloco-instrucoes.md`](template/bloco-instrucoes.md) é um trecho curto pra entrar no arquivo que a IA lê antes de responder (o seu `CLAUDE.md`, `Instruções.md`, o nome que você deu). A partir dali ela mesma segue as regras.
