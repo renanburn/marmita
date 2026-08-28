@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/hero.png" alt="Em pixel art, um prato de restaurante quase vazio com uma conta comprida e moedas voando embora, uma seta pontilhada, e do outro lado uma marmita de alumínio aberta e cheia: arroz, feijão, ovo frito, farofa, salada e laranja, com moedas guardadas ao lado" width="820">
+</p>
+
 <h1 align="center">marmita</h1>
 
 <p align="center">
