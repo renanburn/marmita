@@ -78,7 +78,7 @@ A regra do fan-out: **o trabalho braçal em paralelo roda no degrau leve; o julg
 
 ## O combo
 
-O [gororoba](https://github.com/renanburn/gororoba) tira o slop do texto. O [tempero](https://github.com/renanburn/tempero) põe a sua voz. O [saudade](https://github.com/renanburn/saudade) guarda o que a empresa decidiu. A **marmita** faz tudo isso caber na conta.
+O [gororoba](https://github.com/renanburn/gororoba) tira o slop do texto. O [tempero](https://github.com/renanburn/tempero) põe a sua voz. O [saudade](https://github.com/renanburn/saudade) guarda o que a empresa decidiu. O [sobrinho](https://github.com/renanburn/sobrinho) desenha com a cara da sua marca. A **marmita** faz tudo isso caber na conta.
 
 ## Licença
 
